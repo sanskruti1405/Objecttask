@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Check whether the email property exists in a user object.</h1>
+    <script>
+      let email = {
+        from: "xyz123@gmail.com",
+        to: "abc234@gmail.com",
+        sub: "Holiday",
+      };
+
+      if (email.from == undefined) {
+        console.log("This property does not exists");
+      } else {
+        console.log("This property exists");
+      }
+
+      if (email.to == undefined) {
+        console.log("This property does not exists");
+      } else {
+        console.log("This property exists");
+      }
+
+      if (email.sub == undefined) {
+        console.log("This property does not exists");
+      } else {
+        console.log("This property exists");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Count the total number of properties in a book object.</h1>
+    <script>
+      let book = {
+        bname: "SevenSceret",
+        price: 500,
+        Author: "Anonymous",
+        pages: 250,
+      };
+
+      console.log(book);
+
+      console.log("Counting The propertise of the book object");
+      let count = 0;
+      for (let key in book) {
+        count++;
+      }
+      console.log("Total propertise of book:", count);
+    </script>
+  </body>
+</html>
